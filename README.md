@@ -40,9 +40,9 @@
 | Proyecto | Enfoque | Stack Principal | Enlace |
 | :--- | :--- | :--- | :---: |
 | **Finanza** — Gestión de Ingresos y Egresos | Full Stack & Testing | TypeScript · React 18 · Express 5 · MongoDB · Docker · Vitest | [Repo](https://github.com/ChriSHM29/ingresos_egresosv2) |
-| **SGIP** — Sistema de Gestión de Inventario Predictivo | Backend, Datos & CI/CD | Java · Spring Boot · React · PostgreSQL · Python · Docker · Jenkins | *(En preparación)* |
-| **VoxDuel** — Práctica Gamificada de Inglés | Full Stack & ORM | Next.js · React · TypeScript · PostgreSQL · Drizzle ORM | *(En preparación)* |
-| **SAET** — Sistema Anti-Estafas Turísticas | Full Stack & Seguridad | Angular · Node.js · Express · MySQL · JWT · BCrypt · Docker | *(En preparación)* |
+| **SGIP** — Sistema de Gestión de Inventario Predictivo | Backend, Datos & CI/CD | Java · Spring Boot · React · PostgreSQL · Python · Docker · Jenkins | [Demo](https://sgip-proy.vercel.app) |
+| **VoxDuel** — Práctica Gamificada de Inglés | Full Stack & ORM | Next.js · React · TypeScript · PostgreSQL · Drizzle ORM | [Demo](https://speakflow-62i2.onrender.com/?tab=lessons) |
+| **SAET** — Sistema Anti-Estafas Turísticas | Full Stack & Seguridad | Angular · Node.js · Express · MySQL · JWT · BCrypt · Docker | [Repo](https://github.com/ChriSHM29/SAET) |
 | **Mesa de Reuniones** — Tablero Kanban | Coordinación & Tests | Python · HTML/CSS · Persistencia JSON · Unittest | [Repo](https://github.com/ChriSHM29/mesa-reuniones) |
 
 ---
