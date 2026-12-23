@@ -1,48 +1,54 @@
-<div align="left">
+<div align="center">
 
 # Christian Saúl Muñoa Huertas
-*Desarrollo Full Stack, Proyectos de Datos & Automatización con enfoque AI-Augmented*
 
-[![CV Digital](https://img.shields.io/badge/🌐_Ver_CV_Digital_Interactivo-b02a1a?style=for-the-badge)](https://chris-mh.pages.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-chris--mhuertas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chris-mhuertas)
-[![Email](https://img.shields.io/badge/Contacto-chrismh199629%40gmail.com-181614?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chrismh199629@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=ChriSHM29&label=Visitas&color=b02a1a&style=for-the-badge)
+**Software & AI Automation Developer · Full Stack, APIs & Agentic AI**  
+*Ingeniería de Sistemas (7.º ciclo concluido — Décimo superior, UTP) · Perú (Remoto / Presencial)*
+
+[![CV Digital](https://img.shields.io/badge/VER_CV_DIGITAL_INTERACTIVO-1E4D7B?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://chris-mh.pages.dev/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CHRIS--MHUERTAS-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chris-mhuertas)
+[![Email](https://img.shields.io/badge/CONTACTO-CHRISMH199629%40GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chrismh199629@gmail.com)
+![Visitas](https://komarev.com/ghpvc/?username=ChriSHM29&label=VISITAS&color=1E4D7B&style=for-the-badge)
 
 </div>
 
 ---
 
 ### ⚡ Sobre mí
-
-- 🎓 Estudiante de **Ingeniería de Sistemas** 
-- 💻 Desarrollo aplicaciones **Full Stack** y proyectos de **Datos** validando el código con pruebas, ejecución local reproducible (Docker) y control de versiones.
-- 🎷 Explora mi portal interactivo con reproductor *Jazz Kissa*: **[cv-digital-portal.pages.dev](https://cv-digital-portal.pages.dev)**
+- 🎓 Estudiante de Ingeniería de Sistemas (**7.º ciclo concluido — Décimo superior**, UTP).
+- 💻 Construyo aplicaciones web **Full Stack**, **APIs REST seguras** y flujos de **automatización con Agentic AI**, validando resultados con pruebas automatizadas, Docker y CI/CD.
+- 🤖 Actualmente profundizando en **Oracle Agentic AI Foundations**, orquestación de flujos y arquitectura de APIs.
+- 🌐 Explora mi portal interactivo: [chris-mh.pages.dev](https://chris-mh.pages.dev/)
 
 ---
 
 ### 🛠 Stack & Tecnologías
 
-#### Desarrollo Full Stack (Backend & Frontend)
+**Backend & Frontend (Full Stack)**  
 [![Full Stack](https://skillicons.dev/icons?i=java,spring,nodejs,express,ts,react,nextjs,angular,html,css)](https://github.com/ChriSHM29)
 
-#### Datos & Bases de Datos
-[![Datos](https://skillicons.dev/icons?i=python,postgres,mysql)](https://github.com/ChriSHM29)
+**Datos & Bases de Datos**  
+[![Datos](https://skillicons.dev/icons?i=python,postgres,mysql,mongodb)](https://github.com/ChriSHM29)
 
-#### Entrega, DevOps & Entorno
-[![DevOps](https://skillicons.dev/icons?i=git,github,docker,jenkins,githubactions,vercel,cloudflare,linux)](https://github.com/ChriSHM29)
+**DevOps, Cloud & Entrega**  
+[![DevOps](https://skillicons.dev/icons?i=git,github,docker,jenkins,githubactions,aws,vercel,cloudflare,linux)](https://github.com/ChriSHM29)
 
 ---
 
 ### 🚀 Proyectos Destacados
 
-| Proyecto | Área | Tecnologías Clave |
-| :--- | :--- | :--- |
-| **SGIP — Sistema de Gestión de Inventario Predictivo** | Backend, Datos y CI/CD | `Spring Boot` · `React` · `PostgreSQL` · `Python` · `Docker` · `Jenkins` |
-| **VoxDuel — Práctica Gamificada de Inglés** | Desarrollo Full Stack | `Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Drizzle ORM` |
-| **SAET — Sistema Anti-Estafas Turísticas** | Full Stack y Seguridad | `Angular` · `Node.js` · `Express` · `MySQL` · `JWT` · `BCrypt` · `Docker` |
+| Proyecto | Enfoque | Stack Principal | Enlace |
+| :--- | :--- | :--- | :---: |
+| **Finanza** — Gestión de Ingresos y Egresos | Full Stack & Testing | TypeScript · React 18 · Express 5 · MongoDB · Docker · Vitest | [Repo](https://github.com/ChriSHM29/ingresos_egresosv2) |
+| **SGIP** — Sistema de Gestión de Inventario Predictivo | Backend, Datos & CI/CD | Java · Spring Boot · React · PostgreSQL · Python · Docker · Jenkins | *(En preparación)* |
+| **VoxDuel** — Práctica Gamificada de Inglés | Full Stack & ORM | Next.js · React · TypeScript · PostgreSQL · Drizzle ORM | *(En preparación)* |
+| **SAET** — Sistema Anti-Estafas Turísticas | Full Stack & Seguridad | Angular · Node.js · Express · MySQL · JWT · BCrypt · Docker | *(En preparación)* |
+| **Mesa de Reuniones** — Tablero Kanban | Coordinación & Tests | Python · HTML/CSS · Persistencia JSON · Unittest | [Repo](https://github.com/ChriSHM29/mesa-reuniones) |
 
 ---
 
-### 📜 Certificaciones
-- **Google AI Essentials** (2026) · **Google Data Analytics Professional Certificate** (2026)
-- **Google IT Support Professional Certificate** (2026) · **CCNA: Introducción a las redes** (2025)
+### 📜 Certificaciones & Idiomas
+- **EF SET English Certificate — 73/100 (C2 Proficient)** · [Verificar](https://cert.efset.org/en/HtC2y6)
+- **Fundamentos de AWS: Cloud, Serverless y Operación** — Commit Academy (2026)
+- **Google Data Analytics** (2026) · **Google IT Support** (2026) · **Google AI Essentials** (2026)
+- **CCNA: Introduction to Networks** — Cisco (2025) · **IBM Enterprise Design Thinking Practitioner** (2026)
